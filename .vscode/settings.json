@@ -1,0 +1,5 @@
+{
+    "code-runner.executorMap": {
+        "typescript": "pnpx ts-node --files --transpile-only"
+    }
+}
